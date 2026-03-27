@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Tasyakuran Ulang Tahun - Ananda Muhammad Fajar</title>
+    
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Background Audio -->
+    <audio id="bg-music" loop>
+        <!-- Ganti dengan URL musik islami yang aktif -->
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Control -->
+    <button id="music-btn" class="hidden">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <!-- Envelope Cover (With GIF Background via CSS) -->
+    <div id="envelope-cover">
+        <div class="envelope-wrapper" data-aos="zoom-in" data-aos-duration="1500">
+            <div class="envelope-content">
+                <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+                <h2>Undangan Tasyakuran</h2>
+                <h1>Muhammad Fajar</h1>
+                <h3>Ulang Tahun ke-10</h3>
+                
+                <hr style="border:0; border-top:1px solid #C5A059; margin: 20px 0; opacity: 0.5;">
+                
+                <div class="guest-box">
+                    <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+                    <span id="guest-name">Tamu Undangan</span>
+                </div>
+
+                <button class="btn-open" onclick="openInvitation()">
+                    <i class="fas fa-envelope-open-text"></i> Buka Undangan
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-box" data-aos="fade-up" data-aos-delay="500">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Basmala.svg/1024px-Basmala.svg.png" alt="Bismillah" class="bismillah-img">
+            <p class="subtitle">Tasyakuran Ulang Tahun</p>
+            <h1 class="hero-child-name">Muhammad Fajar</h1>
+            <h2 class="hero-age">Yang Ke-10</h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+                Tanpa mengurangi rasa hormat, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan berbagi kebahagiaan.
+            </p>
+        </div>
+    </section>
+
+    <!-- Doa Section -->
+    <div id="doa" data-aos="zoom-in-up">
+        <p class="doa-arabic">اللهم بارك في عمره واجعله من الصالحين</p>
+        <p class="doa-translation">"Ya Allah, berkahilah umurnya dan jadikanlah ia termasuk anak-anak yang saleh, berbakti kepada kedua orang tua, serta bermanfaat bagi agama dan negara."</p>
+    </div>
+
+    <!-- Profil Section -->
+    <section id="profil" data-aos="fade-up">
+        <h2 class="section-title">Ananda Tersayang</h2>
+        <p class="section-subtitle">Yang Sedang Berbahagia</p>
+        
+        <div class="profile-card">
+            <div class="profile-img-container">
+                <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=300&q=80" alt="Foto Anak" class="profile-img">
+            </div>
+            <h3 class="profile-name">Ananda Muhammad Fajar</h3>
+            <p class="parents-info">
+                Putra pertama dari pasangan<br>
+                <span>Bapak Abdullah</span> & <span>Ibu Siti Sarah</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Event Info Section -->
+    <section id="event">
+        <div class="event-wrapper">
+            <h2 class="section-title">Waktu & Tempat</h2>
+            <p class="section-subtitle">Pelaksanaan Acara</p>
+
+            <div class="event-grid">
+                <!-- Resepsi/Acara -->
+                <div class="event-card" data-aos="fade-right">
+                    <div class="event-icon-container">
+                        <i class="far fa-calendar-alt"></i>
+                    </div>
+                    <h3>Hari & Tanggal</h3>
+                    <p>Minggu, 15 Agustus 2026</p>
+                    <hr>
+                    <h3 style="font-size: 1.2rem;">Waktu</h3>
+                    <p>09:00 WIB - Selesai</p>
+                </div>
+
+                <!-- Lokasi -->
+                <div class="event-card" data-aos="fade-left">
+                    <div class="event-icon-container">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Lokasi Acara</h3>
+                    <p><strong>Kediaman Mempelai / Keluarga</strong><br>
+                       Jl. Pangeran Antasari No. 12<br>
+                       Pangkalan Bun, Kotawaringin Barat<br>
+                       Kalimantan Tengah
+                    </p>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-wrapper" id="countdown" data-aos="zoom-in">
+                <div class="countdown-item">
+                    <span class="number" id="cd-days">00</span>
+                    <span class="label">Hari</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="number" id="cd-hours">00</span>
+                    <span class="label">Jam</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="number" id="cd-mins">00</span>
+                    <span class="label">Menit</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="number" id="cd-secs">00</span>
+                    <span class="label">Detik</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" data-aos="fade-up">
+        <h2 class="section-title">Galeri Momen</h2>
+        <p class="section-subtitle">Keceriaan Ananda</p>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=600&q=80" alt="Gallery">
+                <div class="gallery-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1530103862676-de889fa09fcf?auto=format&fit=crop&w=600&q=80" alt="Gallery">
+                <div class="gallery-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=600&q=80" alt="Gallery">
+                <div class="gallery-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                <img src="https://images.unsplash.com/photo-1544640808-32ca72ac7f37?auto=format&fit=crop&w=600&q=80" alt="Gallery">
+                <div class="gallery-overlay"><i class="fas fa-heart"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Section -->
+    <section id="gift" data-aos="fade-up">
+        <div class="gift-wrapper">
+            <h2 class="section-title">Tanda Kasih</h2>
+            <p class="section-subtitle">Kirimkan Hadiah Digital</p>
+            
+            <p style="text-align: center; color: var(--text-muted); margin-bottom: 40px; font-size: 0.95rem;">
+                Tanpa mengurangi rasa hormat, bagi Bapak/Ibu/Saudara/i yang ingin memberikan tanda kasih untuk Ananda, dapat mengirimkannya melalui dompet digital berikut:
+            </p>
+
+            <div class="gift-card" data-aos="zoom-in">
+                <!-- GIF Box -->
+                <img src="https://media.giphy.com/media/l0ExhcMymdL6TrZ84/giphy.gif" alt="Gift Animation" class="gift-gif">
+                
+                <div class="bank-details">
+                    <!-- Gunakan Logo DANA -->
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Logo_dana_blue.svg/1024px-Logo_dana_blue.svg.png" alt="DANA" class="brand-logo">
+                    <h3 class="account-number">081359088246</h3>
+                    <p class="account-name">a.n Keluarga / Penyelenggara</p>
+                    
+                    <button class="btn-copy" onclick="copyToClipboard('081359088246', this)">
+                        <i class="far fa-copy"></i> Salin Nomor DANA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Maps Section -->
+    <section id="lokasi" data-aos="fade-up" style="background-color: var(--cream-dark); max-width: 100%;">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2 class="section-title">Peta Lokasi</h2>
+            <p class="section-subtitle">Panduan Arah Acara</p>
+
+            <div class="map-container" data-aos="zoom-in">
+                <!-- Google Maps Iframe -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15915.93922638361!2d111.6083167!3d-2.6841103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e08e5e78cdbe897%3A0x6bbaaa21d8b74a3f!2sPangkalan%20Bun%2C%20Kotawaringin%20Barat%20Regency%2C%20Central%20Kalimantan!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <a href="https://maps.google.com/?q=Pangkalan+Bun" target="_blank" class="btn-map">
+                <i class="fas fa-location-arrow"></i> Petunjuk Arah via Google Maps
+            </a>
+        </div>
+    </section>
+
+    <!-- RSVP WhatsApp Section & Guestbook display -->
+    <section>
+        <!-- RSVP Form (Ke Wa) -->
+        <div id="rsvp" data-aos="fade-up">
+            <h2 class="section-title">RSVP & Ucapan</h2>
+            <p class="section-subtitle">Konfirmasi Kehadiran Mohon Diisi</p>
+
+            <form id="wa-form" class="rsvp-form">
+                <div class="form-group">
+                    <label class="form-label">Nama Lengkap</label>
+                    <input type="text" id="wa-name" class="form-control" placeholder="Nama Anda" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="form-label">Konfirmasi Kehadiran</label>
+                    <select id="wa-attendance" class="form-control" required>
+                        <option value="Hadir">Ya, Saya Akan Hadir</option>
+                        <option value="Tidak Hadir">Mohon Maaf, Saya Tidak Bisa Hadir</option>
+                        <option value="Ragu-ragu">Masih Ragu-ragu</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="count-wrapper">
+                    <label class="form-label">Jumlah Tamu</label>
+                    <select id="wa-count" class="form-control">
+                        <option value="1">1 Orang</option>
+                        <option value="2">2 Orang</option>
+                        <option value="3">3 Orang</option>
+                        <option value="Lebih dari 3">Lebih dari 3 Orang</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Ucapan & Doa</label>
+                    <textarea id="wa-message" class="form-control" rows="4" placeholder="Tuliskan ucapan dan doa untuk Ananda Fajar..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-wa">
+                    <i class="fab fa-whatsapp"></i> Kirim Konfirmasi ke WhatsApp
+                </button>
+                <p style="font-size: 0.8rem; margin-top: 10px; opacity: 0.8; text-align: center;">Mengirim ini akan otomatis membuka WhatsApp ke nomor penyelenggara.</p>
+            </form>
+        </div>
+
+        <!-- Guestbook List display -->
+        <div class="guestbook-display" data-aos="fade-up">
+            <h3 style="color: var(--sage-dark); font-family: var(--font-heading); margin-bottom: 20px; font-size: 1.8rem;">Daftar Ucapan Tamu</h3>
+            <div class="guestbook-list" id="guestbook-list">
+                <!-- List dipopulate via JS -->
+                <div class="guest-message-card">
+                    <div class="guest-name">Keluarga Besar Budi <span class="guest-badge" style="background:#d1e7dd; color:#0f5132;"><i class="fas fa-check-circle"></i> Hadir</span></div>
+                    <span class="guest-time"><i class="far fa-clock"></i> Baru saja</span>
+                    <p class="guest-text">"Barakallah fii umrik Ananda Fajar. Semoga menjadi anak yang sholeh, berbakti kepada orang tua, dan berguna bagi agama, nusa, dan bangsa. Aamiin."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">Fajar's 10th</div>
+        <p class="footer-text">
+            "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu."
+        </p>
+        <p class="footer-salam">وَالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</p>
+        
+        <div class="credit">
+            &copy; 2026 Tasyakuran Ananda Fajar. Dibuat dengan cinta untuk Pangkalan Bun.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
